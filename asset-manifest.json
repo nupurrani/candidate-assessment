@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/candidate-assessment/static/css/main.e6c13ad2.css",
+    "main.js": "/candidate-assessment/static/js/main.e91c1856.js",
+    "index.html": "/candidate-assessment/index.html",
+    "main.e6c13ad2.css.map": "/candidate-assessment/static/css/main.e6c13ad2.css.map",
+    "main.e91c1856.js.map": "/candidate-assessment/static/js/main.e91c1856.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.e91c1856.js"
+  ]
+}
